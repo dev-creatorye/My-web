@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: linear-gradient(45deg, #007bff, #0056b3);
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+section {
+    padding: 2rem 0;
+}
+
+#benefits .col-md-4 {
+    margin-bottom: 1rem;
+}
+
+footer {
+    background-color: #f8f9fa;
+}
